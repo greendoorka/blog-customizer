@@ -77,7 +77,7 @@ export const ArticleParamsForm = ({
           ></Select>
           <RadioGroup
             title="размер шрифта"
-            name="size"
+            name="radio"
             options={fontSizeOptions}
             selected={size}
             onChange={setSize}
