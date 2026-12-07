@@ -57,7 +57,8 @@ export const ArticleParamsForm = ({
             });
             setOpen(!open);
           }}
-          onReset={() => {
+          onReset={(e) => {
+            e.preventDefault();
             onChange(defaultArticleState);
             setSize(defaultArticleState.fontSizeOption);
             setFont(defaultArticleState.fontFamilyOption);
