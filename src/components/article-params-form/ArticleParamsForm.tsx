@@ -55,7 +55,6 @@ export const ArticleParamsForm = ({
               contentWidth: width,
               fontSizeOption: size,
             });
-            setOpen(!open);
           }}
           onReset={(e) => {
             e.preventDefault();
